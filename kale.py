@@ -1,4 +1,5 @@
 from datetime import datetime
+from brain import think
 
 def reply(command):
     command = command.lower().strip()
@@ -11,12 +12,6 @@ def reply(command):
         return "It's " + datetime.now().strftime("%A %d %B")
     elif command == "who are you":
         return "I'm Kale, Mk1. Still learning."
-    elif command == "joke":
-        return "Knock Knock"
-    elif command in == ("Who's there', "whos there", "who"):
-        return "Lettuce."
-    elif command == "lettuce who":
-        return "Lettuce in, it's freezing out here!"
     else:
         return "Not quite there yet."
 
@@ -28,6 +23,10 @@ while True:
     if command.lower().strip() == "bye":
         print("Kale: In a bit.")
         break
-    print("Kale:", reply(command))
+    try:
+        answer = think(command)
+    except Exception:
+        answer = reply(command) + " (offline mode)"
+    print("Kale:", answer)
 
 
