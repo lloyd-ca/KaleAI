@@ -4,6 +4,8 @@
 
 <p align="center"><b>A patient, private voice assistant that runs on old laptops.</b></p>
 
+<p align="center"><a href="https://lloyd-ca.github.io/KaleAI/"><b>Try the web version in your browser</b></a> · no install, works on phones</p>
+
 ---
 
 Kale is a desktop voice assistant you can talk to, clap at, or wave at. It listens properly (it waits while you pause to think), answers out loud in plain, friendly language, and can open apps, read your uni timetable, control music and close browser tabs.
@@ -93,7 +95,9 @@ echo "GEMINI_API_KEY=your-key" > .env
 bash install_shortcuts.sh   # desktop icon, Menu entry, start on login
 ```
 
-Or run it straight from a terminal:
+The [web version](https://lloyd-ca.github.io/KaleAI/) (`docs/index.html`) is a single page with the same patient listening and friendly style. Talking works in Chrome and Edge (typing works everywhere), and each person uses their own free Gemini key, kept in their browser. It can't control the computer like the desktop app.
+
+Or run the desktop app straight from a terminal:
 
 ```bash
 source .venv/bin/activate
@@ -144,7 +148,6 @@ Most tests run without any hardware: they feed Kale fake microphone audio, fake 
 ## Roadmap
 
 - Test with people who find computers hard, and change it based on what they say
-- A web version that friends can try without installing anything
 - Learn an individual user's voice from a few recordings
 - Speaker recognition, so Kale only takes commands from its owner
 - A hosted API so friends don't need their own key
