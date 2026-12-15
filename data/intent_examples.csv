@@ -1,0 +1,455 @@
+text,label,template
+"Cale, remember I've got a test on friday",to_kale,to_kale-0
+"Cale, search for excel tutorials",to_kale,to_kale-0
+"Cale, skip this song",to_kale,to_kale-0
+"Cale, turn it up",to_kale,to_kale-0
+"Cale, what have I got tomorrow",to_kale,to_kale-0
+"Cale, what time is it",to_kale,to_kale-0
+"Cale, what's my next lecture",to_kale,to_kale-0
+"Cale, what's on my timetable",to_kale,to_kale-0
+"Cale, what's the date",to_kale,to_kale-0
+"Kail, how long have I been on youtube",to_kale,to_kale-0
+"Kail, open the terminal",to_kale,to_kale-0
+"Kail, open vs code",to_kale,to_kale-0
+"Kail, pause the music",to_kale,to_kale-0
+"Kail, play some music",to_kale,to_kale-0
+"Kail, remember I've got a test on friday",to_kale,to_kale-0
+"Kail, search for excel tutorials",to_kale,to_kale-0
+"Kail, tell me a joke",to_kale,to_kale-0
+"Kail, what have I got tomorrow",to_kale,to_kale-0
+"Kail, what time is it",to_kale,to_kale-0
+"Kail, what's the date",to_kale,to_kale-0
+"Kale, close this tab",to_kale,to_kale-0
+"Kale, how long have I been on youtube",to_kale,to_kale-0
+"Kale, open the terminal",to_kale,to_kale-0
+"Kale, pause the music",to_kale,to_kale-0
+"Kale, play some music",to_kale,to_kale-0
+"alright Cale, remember I've got a test on friday",to_kale,to_kale-1
+"alright Kail, turn it up",to_kale,to_kale-1
+"alright Kale, how long have I been on youtube",to_kale,to_kale-1
+"alright Kale, open vs code",to_kale,to_kale-1
+"alright Kale, what did I do today",to_kale,to_kale-1
+"alright Kale, what time is it",to_kale,to_kale-1
+"alright Kayle, open vs code",to_kale,to_kale-1
+"hey Cale, pause the music",to_kale,to_kale-1
+"hey Cale, skip this song",to_kale,to_kale-1
+"hey Cale, what's on my timetable",to_kale,to_kale-1
+"hey Kail, tell me a joke",to_kale,to_kale-1
+"hey Kale, how long have I been on youtube",to_kale,to_kale-1
+"hey Kale, open firefox",to_kale,to_kale-1
+"hey Kale, open vs code",to_kale,to_kale-1
+"hey Kale, pause the music",to_kale,to_kale-1
+"hey Kale, search for excel tutorials",to_kale,to_kale-1
+"hey Kale, turn the volume down",to_kale,to_kale-1
+"hey Kale, what's the date",to_kale,to_kale-1
+"oi Cale, when's my micro econ exam",to_kale,to_kale-1
+"oi Kail, play some music",to_kale,to_kale-1
+"oi Kail, turn the volume down",to_kale,to_kale-1
+"oi Kail, what's on my timetable",to_kale,to_kale-1
+"oi Kale, open firefox",to_kale,to_kale-1
+"oi Kale, tell me a joke",to_kale,to_kale-1
+"oi Kale, turn it up",to_kale,to_kale-1
+Cale how long have I been on youtube,to_kale,to_kale-2
+Cale open firefox,to_kale,to_kale-2
+Cale pause the music,to_kale,to_kale-2
+Cale skip this song,to_kale,to_kale-2
+Cale turn it up,to_kale,to_kale-2
+Cale what have I got tomorrow,to_kale,to_kale-2
+Cale what's my next lecture,to_kale,to_kale-2
+Kail close this tab,to_kale,to_kale-2
+Kail how long have I been on youtube,to_kale,to_kale-2
+Kail open the terminal,to_kale,to_kale-2
+Kail open vs code,to_kale,to_kale-2
+Kail pause the music,to_kale,to_kale-2
+Kail remember I've got a test on friday,to_kale,to_kale-2
+Kail tell me a joke,to_kale,to_kale-2
+Kail turn the volume down,to_kale,to_kale-2
+Kail what's the date,to_kale,to_kale-2
+Kail when's my micro econ exam,to_kale,to_kale-2
+Kale close this tab,to_kale,to_kale-2
+Kale open firefox,to_kale,to_kale-2
+Kale open the terminal,to_kale,to_kale-2
+Kale open vs code,to_kale,to_kale-2
+Kale pause the music,to_kale,to_kale-2
+Kale play some music,to_kale,to_kale-2
+Kale remember I've got a test on friday,to_kale,to_kale-2
+Kale skip this song,to_kale,to_kale-2
+"close this tab, Cale",to_kale,to_kale-3
+"close this tab, Kale",to_kale,to_kale-3
+"close this tab, Kayle",to_kale,to_kale-3
+"how long have I been on youtube, Kale",to_kale,to_kale-3
+"how long have I been on youtube, Kayle",to_kale,to_kale-3
+"open firefox, Cale",to_kale,to_kale-3
+"open firefox, Kale",to_kale,to_kale-3
+"open firefox, Kayle",to_kale,to_kale-3
+"open the terminal, Cale",to_kale,to_kale-3
+"open the terminal, Kale",to_kale,to_kale-3
+"open vs code, Kale",to_kale,to_kale-3
+"open vs code, Kayle",to_kale,to_kale-3
+"pause the music, Kale",to_kale,to_kale-3
+"play some music, Kayle",to_kale,to_kale-3
+"remember I've got a test on friday, Cale",to_kale,to_kale-3
+"remember I've got a test on friday, Kail",to_kale,to_kale-3
+"remember I've got a test on friday, Kale",to_kale,to_kale-3
+"search for excel tutorials, Kail",to_kale,to_kale-3
+"search for excel tutorials, Kale",to_kale,to_kale-3
+"search for excel tutorials, Kayle",to_kale,to_kale-3
+"skip this song, Kale",to_kale,to_kale-3
+"tell me a joke, Kail",to_kale,to_kale-3
+"tell me a joke, Kale",to_kale,to_kale-3
+"tell me a joke, Kayle",to_kale,to_kale-3
+"turn it up, Kale",to_kale,to_kale-3
+"actually, wait Kail, open vs code",to_kale,to_kale-4
+"actually, wait Kale, remember I've got a test on friday",to_kale,to_kale-4
+"actually, wait Kale, tell me a joke",to_kale,to_kale-4
+"actually, wait Kayle, open vs code",to_kale,to_kale-4
+"actually, wait Kayle, play some music",to_kale,to_kale-4
+"actually, wait Kayle, turn the volume down",to_kale,to_kale-4
+"actually, wait Kayle, what's the date",to_kale,to_kale-4
+"erm, wait Cale, open the terminal",to_kale,to_kale-4
+"erm, wait Cale, search for excel tutorials",to_kale,to_kale-4
+"erm, wait Cale, turn the volume down",to_kale,to_kale-4
+"erm, wait Kail, close this tab",to_kale,to_kale-4
+"erm, wait Kail, open the terminal",to_kale,to_kale-4
+"erm, wait Kale, open firefox",to_kale,to_kale-4
+"erm, wait Kale, open the terminal",to_kale,to_kale-4
+"erm, wait Kale, open vs code",to_kale,to_kale-4
+"erm, wait Kale, pause the music",to_kale,to_kale-4
+"erm, wait Kale, play some music",to_kale,to_kale-4
+"erm, wait Kale, remember I've got a test on friday",to_kale,to_kale-4
+"erm, wait Kale, tell me a joke",to_kale,to_kale-4
+"erm, wait Kale, turn it up",to_kale,to_kale-4
+"erm, wait Kale, what have I got tomorrow",to_kale,to_kale-4
+"erm, wait Kale, what's on my timetable",to_kale,to_kale-4
+"erm, wait Kayle, close this tab",to_kale,to_kale-4
+"hmm, wait Cale, open vs code",to_kale,to_kale-4
+"hmm, wait Cale, turn the volume down",to_kale,to_kale-4
+Cale can you open vs code,to_kale,to_kale-5
+Cale can you pause the music,to_kale,to_kale-5
+Cale can you play some music,to_kale,to_kale-5
+Cale can you skip this song,to_kale,to_kale-5
+Cale can you tell me a joke,to_kale,to_kale-5
+Cale can you turn the volume down,to_kale,to_kale-5
+Cale can you what time is it,to_kale,to_kale-5
+Cale can you what's my next lecture,to_kale,to_kale-5
+Kail can you how long have I been on youtube,to_kale,to_kale-5
+Kail can you open firefox,to_kale,to_kale-5
+Kail can you open the terminal,to_kale,to_kale-5
+Kail can you open vs code,to_kale,to_kale-5
+Kail can you pause the music,to_kale,to_kale-5
+Kail can you turn it up,to_kale,to_kale-5
+Kail can you what's my next lecture,to_kale,to_kale-5
+Kale can you close this tab,to_kale,to_kale-5
+Kale can you how long have I been on youtube,to_kale,to_kale-5
+Kale can you open firefox,to_kale,to_kale-5
+Kale can you open the terminal,to_kale,to_kale-5
+Kale can you open vs code,to_kale,to_kale-5
+Kale can you pause the music,to_kale,to_kale-5
+Kale can you play some music,to_kale,to_kale-5
+Kale can you remember I've got a test on friday,to_kale,to_kale-5
+Kale can you skip this song,to_kale,to_kale-5
+Kale can you tell me a joke,to_kale,to_kale-5
+Cale could you how long have I been on youtube please,to_kale,to_kale-6
+Cale could you open the terminal please,to_kale,to_kale-6
+Cale could you pause the music please,to_kale,to_kale-6
+Cale could you skip this song please,to_kale,to_kale-6
+Cale could you what did I do today please,to_kale,to_kale-6
+Cale could you what have I got tomorrow please,to_kale,to_kale-6
+Cale could you what's on my timetable please,to_kale,to_kale-6
+Cale could you when's my micro econ exam please,to_kale,to_kale-6
+Kail could you close this tab please,to_kale,to_kale-6
+Kail could you open vs code please,to_kale,to_kale-6
+Kail could you pause the music please,to_kale,to_kale-6
+Kail could you what have I got tomorrow please,to_kale,to_kale-6
+Kail could you what's my next lecture please,to_kale,to_kale-6
+Kale could you close this tab please,to_kale,to_kale-6
+Kale could you how long have I been on youtube please,to_kale,to_kale-6
+Kale could you open firefox please,to_kale,to_kale-6
+Kale could you open the terminal please,to_kale,to_kale-6
+Kale could you open vs code please,to_kale,to_kale-6
+Kale could you pause the music please,to_kale,to_kale-6
+Kale could you play some music please,to_kale,to_kale-6
+Kale could you search for excel tutorials please,to_kale,to_kale-6
+Kale could you skip this song please,to_kale,to_kale-6
+Kale could you tell me a joke please,to_kale,to_kale-6
+Kale could you turn it up please,to_kale,to_kale-6
+Kale could you turn the volume down please,to_kale,to_kale-6
+alright Kail,to_kale,to_kale-7
+alright Kale,to_kale,to_kale-7
+alright Kayle,to_kale,to_kale-7
+hey Cale,to_kale,to_kale-7
+hey Kale,to_kale,to_kale-7
+hey Kayle,to_kale,to_kale-7
+oi Cale,to_kale,to_kale-7
+oi Kail,to_kale,to_kale-7
+oi Kale,to_kale,to_kale-7
+oi Kayle,to_kale,to_kale-7
+ok Cale,to_kale,to_kale-7
+ok Kale,to_kale,to_kale-7
+ok Kayle,to_kale,to_kale-7
+right Cale,to_kale,to_kale-7
+right Kail,to_kale,to_kale-7
+right Kale,to_kale,to_kale-7
+so Cale,to_kale,to_kale-7
+so Kail,to_kale,to_kale-7
+so Kale,to_kale,to_kale-7
+wait Cale,to_kale,to_kale-7
+wait Kale,to_kale,to_kale-7
+wait Kayle,to_kale,to_kale-7
+yo Cale,to_kale,to_kale-7
+yo Kail,to_kale,to_kale-7
+yo Kale,to_kale,to_kale-7
+Cale?,to_kale,to_kale-8
+Kail?,to_kale,to_kale-8
+Kale?,to_kale,to_kale-8
+Kayle?,to_kale,to_kale-8
+"right Cale, quick one, how long have I been on youtube",to_kale,to_kale-9
+"right Cale, quick one, open the terminal",to_kale,to_kale-9
+"right Cale, quick one, play some music",to_kale,to_kale-9
+"right Cale, quick one, turn the volume down",to_kale,to_kale-9
+"right Cale, quick one, what did I do today",to_kale,to_kale-9
+"right Cale, quick one, when's my micro econ exam",to_kale,to_kale-9
+"right Kail, quick one, how long have I been on youtube",to_kale,to_kale-9
+"right Kail, quick one, open firefox",to_kale,to_kale-9
+"right Kail, quick one, pause the music",to_kale,to_kale-9
+"right Kail, quick one, tell me a joke",to_kale,to_kale-9
+"right Kail, quick one, turn it up",to_kale,to_kale-9
+"right Kail, quick one, turn the volume down",to_kale,to_kale-9
+"right Kail, quick one, what's on my timetable",to_kale,to_kale-9
+"right Kale, quick one, close this tab",to_kale,to_kale-9
+"right Kale, quick one, how long have I been on youtube",to_kale,to_kale-9
+"right Kale, quick one, open firefox",to_kale,to_kale-9
+"right Kale, quick one, open the terminal",to_kale,to_kale-9
+"right Kale, quick one, pause the music",to_kale,to_kale-9
+"right Kale, quick one, remember I've got a test on friday",to_kale,to_kale-9
+"right Kale, quick one, search for excel tutorials",to_kale,to_kale-9
+"right Kale, quick one, skip this song",to_kale,to_kale-9
+"right Kale, quick one, tell me a joke",to_kale,to_kale-9
+"right Kale, quick one, turn it up",to_kale,to_kale-9
+"right Kale, quick one, turn the volume down",to_kale,to_kale-9
+"right Kale, quick one, what did I do today",to_kale,to_kale-9
+"Jack hang on. Cale, turn it up",to_kale,to_kale-10
+"Jack hang on. Kail, what have I got tomorrow",to_kale,to_kale-10
+"Jack hang on. Kale, play some music",to_kale,to_kale-10
+"Jack hang on. Kale, tell me a joke",to_kale,to_kale-10
+"Jack hang on. Kale, what's my next lecture",to_kale,to_kale-10
+"Jack hang on. Kayle, pause the music",to_kale,to_kale-10
+"Jack hang on. Kayle, what have I got tomorrow",to_kale,to_kale-10
+"Jack hang on. Kayle, what's my next lecture",to_kale,to_kale-10
+"Sam hang on. Cale, close this tab",to_kale,to_kale-10
+"Sam hang on. Kail, play some music",to_kale,to_kale-10
+"Sam hang on. Kale, close this tab",to_kale,to_kale-10
+"Sam hang on. Kale, open firefox",to_kale,to_kale-10
+"Sam hang on. Kale, open vs code",to_kale,to_kale-10
+"Sam hang on. Kale, remember I've got a test on friday",to_kale,to_kale-10
+"Sam hang on. Kale, search for excel tutorials",to_kale,to_kale-10
+"Sam hang on. Kayle, open firefox",to_kale,to_kale-10
+"Sam hang on. Kayle, search for excel tutorials",to_kale,to_kale-10
+"Sam hang on. Kayle, what have I got tomorrow",to_kale,to_kale-10
+"Tom hang on. Cale, close this tab",to_kale,to_kale-10
+"Tom hang on. Cale, open firefox",to_kale,to_kale-10
+"Tom hang on. Kail, open vs code",to_kale,to_kale-10
+"Tom hang on. Kale, search for excel tutorials",to_kale,to_kale-10
+"Tom hang on. Kale, what have I got tomorrow",to_kale,to_kale-10
+"Tom hang on. Kale, what time is it",to_kale,to_kale-10
+"Tom hang on. Kayle, skip this song",to_kale,to_kale-10
+Cale mate open firefox,to_kale,to_kale-11
+Cale mate open the terminal,to_kale,to_kale-11
+Cale mate pause the music,to_kale,to_kale-11
+Cale mate play some music,to_kale,to_kale-11
+Cale mate remember I've got a test on friday,to_kale,to_kale-11
+Cale mate skip this song,to_kale,to_kale-11
+Cale mate tell me a joke,to_kale,to_kale-11
+Cale mate turn the volume down,to_kale,to_kale-11
+Cale mate what time is it,to_kale,to_kale-11
+Cale mate what's on my timetable,to_kale,to_kale-11
+Cale mate what's the date,to_kale,to_kale-11
+Kail mate close this tab,to_kale,to_kale-11
+Kail mate open firefox,to_kale,to_kale-11
+Kail mate open vs code,to_kale,to_kale-11
+Kail mate pause the music,to_kale,to_kale-11
+Kail mate skip this song,to_kale,to_kale-11
+Kail mate turn it up,to_kale,to_kale-11
+Kail mate what did I do today,to_kale,to_kale-11
+Kail mate what have I got tomorrow,to_kale,to_kale-11
+Kail mate what's my next lecture,to_kale,to_kale-11
+Kail mate what's the date,to_kale,to_kale-11
+Kail mate when's my micro econ exam,to_kale,to_kale-11
+Kale mate close this tab,to_kale,to_kale-11
+Kale mate how long have I been on youtube,to_kale,to_kale-11
+Kale mate open firefox,to_kale,to_kale-11
+I was telling Jack about Kale,about_kale,about_kale-0
+I was telling Jack about Kayle,about_kale,about_kale-0
+I was telling Sam about Kail,about_kale,about_kale-0
+I was telling Sam about Kale,about_kale,about_kale-0
+I was telling Sam about Kayle,about_kale,about_kale-0
+I was telling Tom about Cale,about_kale,about_kale-0
+I was telling Tom about Kale,about_kale,about_kale-0
+I was telling Tom about Kayle,about_kale,about_kale-0
+I was telling everyone about Cale,about_kale,about_kale-0
+I was telling everyone about Kail,about_kale,about_kale-0
+I was telling everyone about Kale,about_kale,about_kale-0
+I was telling everyone about Kayle,about_kale,about_kale-0
+I was telling my lecturer about Cale,about_kale,about_kale-0
+I was telling my lecturer about Kail,about_kale,about_kale-0
+I was telling my lecturer about Kale,about_kale,about_kale-0
+Cale is actually really good,about_kale,about_kale-1
+Cale is my AI assistant,about_kale,about_kale-1
+Cale is on my CV now,about_kale,about_kale-1
+Cale is so slow today,about_kale,about_kale-1
+Cale is still a bit buggy,about_kale,about_kale-1
+Kail is actually really good,about_kale,about_kale-1
+Kail is my AI assistant,about_kale,about_kale-1
+Kail is so slow today,about_kale,about_kale-1
+Kail is still a bit buggy,about_kale,about_kale-1
+Kale is a vegetable,about_kale,about_kale-1
+Kale is actually really good,about_kale,about_kale-1
+Kale is basically my butler,about_kale,about_kale-1
+Kale is my AI assistant,about_kale,about_kale-1
+Kale is on my CV now,about_kale,about_kale-1
+Kale is running on my laptop,about_kale,about_kale-1
+Jack thinks Cale is on my CV now,about_kale,about_kale-2
+Jack thinks Kale is a vegetable,about_kale,about_kale-2
+Jack thinks Kale is my AI assistant,about_kale,about_kale-2
+Jack thinks Kale is running on my laptop,about_kale,about_kale-2
+Jack thinks Kale is still a bit buggy,about_kale,about_kale-2
+Sam thinks Cale is a vegetable,about_kale,about_kale-2
+Sam thinks Cale is actually really good,about_kale,about_kale-2
+Sam thinks Kail is on my CV now,about_kale,about_kale-2
+Sam thinks Kail is so slow today,about_kale,about_kale-2
+Sam thinks Kale is on my CV now,about_kale,about_kale-2
+Sam thinks Kale is still a bit buggy,about_kale,about_kale-2
+Sam thinks Kayle is still a bit buggy,about_kale,about_kale-2
+Tom thinks Kail is basically my butler,about_kale,about_kale-2
+Tom thinks Kale is on my CV now,about_kale,about_kale-2
+Tom thinks Kale is so slow today,about_kale,about_kale-2
+I need to fix Cale's voice,about_kale,about_kale-3
+I need to fix Kail's voice,about_kale,about_kale-3
+I need to fix Kale's voice,about_kale,about_kale-3
+I need to fix Kayle's voice,about_kale,about_kale-3
+did you know Cale can check my timetable,about_kale,about_kale-4
+did you know Cale can close tabs,about_kale,about_kale-4
+did you know Cale can remember stuff,about_kale,about_kale-4
+did you know Cale can tell jokes,about_kale,about_kale-4
+did you know Kail can check my timetable,about_kale,about_kale-4
+did you know Kail can open apps,about_kale,about_kale-4
+did you know Kail can remember stuff,about_kale,about_kale-4
+did you know Kale can check my timetable,about_kale,about_kale-4
+did you know Kale can close tabs,about_kale,about_kale-4
+did you know Kale can open apps,about_kale,about_kale-4
+did you know Kale can play music,about_kale,about_kale-4
+did you know Kale can remember stuff,about_kale,about_kale-4
+did you know Kale can tell jokes,about_kale,about_kale-4
+did you know Kayle can open apps,about_kale,about_kale-4
+did you know Kayle can tell jokes,about_kale,about_kale-4
+I asked Cale to how long have I been on youtube earlier,about_kale,about_kale-5
+I asked Cale to turn the volume down earlier,about_kale,about_kale-5
+I asked Cale to what time is it earlier,about_kale,about_kale-5
+I asked Kail to close this tab earlier,about_kale,about_kale-5
+I asked Kail to how long have I been on youtube earlier,about_kale,about_kale-5
+I asked Kail to open the terminal earlier,about_kale,about_kale-5
+I asked Kail to open vs code earlier,about_kale,about_kale-5
+I asked Kail to pause the music earlier,about_kale,about_kale-5
+I asked Kail to skip this song earlier,about_kale,about_kale-5
+I asked Kail to tell me a joke earlier,about_kale,about_kale-5
+I asked Kail to what have I got tomorrow earlier,about_kale,about_kale-5
+I asked Kail to when's my micro econ exam earlier,about_kale,about_kale-5
+I asked Kale to close this tab earlier,about_kale,about_kale-5
+I asked Kale to open firefox earlier,about_kale,about_kale-5
+I asked Kale to open the terminal earlier,about_kale,about_kale-5
+Cale said it was raining earlier,about_kale,about_kale-6
+Kail said it was raining earlier,about_kale,about_kale-6
+Kale said it was raining earlier,about_kale,about_kale-6
+Kayle said it was raining earlier,about_kale,about_kale-6
+I built Cale myself,about_kale,about_kale-7
+I built Kail myself,about_kale,about_kale-7
+I built Kale myself,about_kale,about_kale-7
+I built Kayle myself,about_kale,about_kale-7
+we should add gestures to Cale,about_kale,about_kale-8
+we should add gestures to Kail,about_kale,about_kale-8
+we should add gestures to Kale,about_kale,about_kale-8
+we should add gestures to Kayle,about_kale,about_kale-8
+Cale keeps mishearing me,about_kale,about_kale-9
+Kail keeps mishearing me,about_kale,about_kale-9
+Kale keeps mishearing me,about_kale,about_kale-9
+Kayle keeps mishearing me,about_kale,about_kale-9
+have you seen the Cale repo on github,about_kale,about_kale-10
+have you seen the Kail repo on github,about_kale,about_kale-10
+have you seen the Kale repo on github,about_kale,about_kale-10
+have you seen the Kayle repo on github,about_kale,about_kale-10
+is Cale still running,about_kale,about_kale-11
+is Kail still running,about_kale,about_kale-11
+is Kale still running,about_kale,about_kale-11
+is Kayle still running,about_kale,about_kale-11
+I'm putting Cale on my CV,about_kale,about_kale-12
+I'm putting Kail on my CV,about_kale,about_kale-12
+I'm putting Kale on my CV,about_kale,about_kale-12
+I'm putting Kayle on my CV,about_kale,about_kale-12
+Cale crisps are actually decent,about_kale,about_kale-13
+Kail crisps are actually decent,about_kale,about_kale-13
+Kale crisps are actually decent,about_kale,about_kale-13
+Kayle crisps are actually decent,about_kale,about_kale-13
+you should try Cale it's sick,about_kale,about_kale-14
+you should try Kail it's sick,about_kale,about_kale-14
+you should try Kale it's sick,about_kale,about_kale-14
+you should try Kayle it's sick,about_kale,about_kale-14
+me and Jack were testing Cale last night,about_kale,about_kale-15
+me and Jack were testing Kale last night,about_kale,about_kale-15
+me and Sam were testing Kail last night,about_kale,about_kale-15
+me and Sam were testing Kale last night,about_kale,about_kale-15
+me and Sam were testing Kayle last night,about_kale,about_kale-15
+me and Tom were testing Cale last night,about_kale,about_kale-15
+me and Tom were testing Kail last night,about_kale,about_kale-15
+me and Tom were testing Kale last night,about_kale,about_kale-15
+me and Tom were testing Kayle last night,about_kale,about_kale-15
+me and everyone were testing Cale last night,about_kale,about_kale-15
+me and everyone were testing Kale last night,about_kale,about_kale-15
+me and my lecturer were testing Cale last night,about_kale,about_kale-15
+me and my lecturer were testing Kale last night,about_kale,about_kale-15
+me and my lecturer were testing Kayle last night,about_kale,about_kale-15
+me and my mum were testing Kail last night,about_kale,about_kale-15
+Cale's coming over later,about_kale,about_kale-16
+Cale's got the ball,about_kale,about_kale-16
+Cale's mum is outside,about_kale,about_kale-16
+Cale's not here,about_kale,about_kale-16
+Cale's on his way,about_kale,about_kale-16
+Cale's running late,about_kale,about_kale-16
+Kail's coming over later,about_kale,about_kale-16
+Kail's mum is outside,about_kale,about_kale-16
+Kail's not here,about_kale,about_kale-16
+Kail's on his way,about_kale,about_kale-16
+Kale's coming over later,about_kale,about_kale-16
+Kale's got the ball,about_kale,about_kale-16
+Kale's mum is outside,about_kale,about_kale-16
+Kale's not here,about_kale,about_kale-16
+Kale's on his way,about_kale,about_kale-16
+is Cale at uni today,about_kale,about_kale-17
+is Cale coming out tonight,about_kale,about_kale-17
+is Cale here yet,about_kale,about_kale-17
+is Cale playing on saturday,about_kale,about_kale-17
+is Kail at uni today,about_kale,about_kale-17
+is Kail here yet,about_kale,about_kale-17
+is Kail playing on saturday,about_kale,about_kale-17
+is Kale at uni today,about_kale,about_kale-17
+is Kale coming out tonight,about_kale,about_kale-17
+is Kale here yet,about_kale,about_kale-17
+is Kale playing on saturday,about_kale,about_kale-17
+is Kayle at uni today,about_kale,about_kale-17
+is Kayle coming out tonight,about_kale,about_kale-17
+is Kayle here yet,about_kale,about_kale-17
+is Kayle playing on saturday,about_kale,about_kale-17
+I bought some kale for the salad,about_kale,about_kale-18
+I bought some kale from tesco,about_kale,about_kale-18
+I bought some kale in the soup,about_kale,about_kale-18
+I bought some kale please,about_kale,about_kale-18
+can you pass the kale for the salad,about_kale,about_kale-18
+can you pass the kale in the soup,about_kale,about_kale-18
+can you pass the kale please,about_kale,about_kale-18
+have you got the kale for tea,about_kale,about_kale-18
+have you got the kale for the salad,about_kale,about_kale-18
+have you got the kale from tesco,about_kale,about_kale-18
+have you got the kale in the soup,about_kale,about_kale-18
+have you got the kale please,about_kale,about_kale-18
+put the kale for tea,about_kale,about_kale-18
+put the kale for the salad,about_kale,about_kale-18
+put the kale from tesco,about_kale,about_kale-18
