@@ -7,7 +7,7 @@ def test_time_has_hours_and_minutes():
 
 
 def test_blocks_apps_not_on_the_list():
-    assert open_app("spotify").startswith("Not allowed")
+    assert open_app("steam").startswith("Not allowed")
 
 
 def test_blocks_websites_without_https():
