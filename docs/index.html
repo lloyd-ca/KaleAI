@@ -1,0 +1,376 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Kale: a patient voice assistant</title>
+<meta name="description" content="Talk to Kale, a patient, friendly assistant. Works in your browser, nothing to install.">
+<link rel="icon" href="kale-icon.png">
+<link rel="apple-touch-icon" href="kale-icon.png">
+<style>
+  :root {
+    --paper: #ECEAE3; --ink: #1f3324; --green: #2E5234; --leaf: #4d8a3c; --soft: #5d6a57;
+    --card: #ffffff; --line: #d6d3c8; --you: #f4f2ec; --focus: #c9862b;
+    --text: 1.25rem;
+  }
+  body.big { --text: 1.5rem; }
+  body.bigger { --text: 1.8rem; }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0; background: var(--paper); color: var(--ink);
+    font-family: system-ui, -apple-system, "Segoe UI", Roboto, Ubuntu, sans-serif;
+    font-size: var(--text); line-height: 1.5;
+  }
+  main { max-width: 760px; margin: 0 auto; padding: 16px 16px 24px; display: flex; flex-direction: column; min-height: 100vh; }
+  header { text-align: center; }
+  header img { width: 220px; max-width: 60vw; height: auto; }
+  .status { display: flex; align-items: center; justify-content: center; gap: .5em; font-weight: 600; color: var(--green); min-height: 2em; }
+  .dot { width: .7em; height: .7em; border-radius: 50%; background: var(--soft); }
+  .dot.listening { background: var(--leaf); animation: pulse 1.2s infinite; }
+  .dot.thinking { background: var(--focus); }
+  @keyframes pulse { 50% { opacity: .35; } }
+  @media (prefers-reduced-motion: reduce) { .dot.listening { animation: none; } }
+
+  #chat { flex: 1; background: var(--card); border: 2px solid var(--line); border-radius: 18px; padding: 16px; overflow-y: auto; min-height: 260px; max-height: 55vh; }
+  .msg { margin: 0 0 14px; padding: 12px 16px; border-radius: 14px; max-width: 92%; white-space: pre-wrap; }
+  .msg.you { background: var(--you); margin-left: auto; }
+  .msg.kale { background: #e7f0e2; color: var(--green); font-weight: 500; }
+  .msg .who { display: block; font-size: .7em; font-weight: 700; text-transform: uppercase; letter-spacing: .05em; color: var(--soft); }
+  .note { color: var(--soft); font-size: .8em; text-align: center; margin: 8px 0; }
+
+  .talk { display: flex; justify-content: center; margin: 18px 0 10px; }
+  #mic {
+    width: 100%; max-width: 420px; min-height: 84px; border: none; border-radius: 999px;
+    background: var(--leaf); color: #fff; font-size: 1.2em; font-weight: 700; cursor: pointer;
+    display: flex; align-items: center; justify-content: center; gap: .5em;
+  }
+  #mic.on { background: #b5452b; }
+  #mic:disabled { background: #9aa494; cursor: not-allowed; }
+  .row { display: flex; gap: 10px; flex-wrap: wrap; justify-content: center; margin: 8px 0; }
+  button.small {
+    font: inherit; font-size: .85em; padding: 10px 18px; min-height: 52px; border-radius: 12px;
+    border: 2px solid var(--line); background: var(--card); color: var(--ink); cursor: pointer;
+  }
+  form.type { display: flex; gap: 10px; margin-top: 8px; }
+  form.type input { flex: 1; font: inherit; padding: 12px 14px; min-height: 56px; border-radius: 12px; border: 2px solid var(--line); }
+  form.type button { font: inherit; padding: 0 20px; border-radius: 12px; border: none; background: var(--green); color: #fff; cursor: pointer; }
+  :focus-visible { outline: 4px solid var(--focus); outline-offset: 2px; }
+
+  #setup { background: var(--card); border: 2px solid var(--line); border-radius: 18px; padding: 20px; margin-top: 8px; }
+  #setup h2 { margin-top: 0; font-size: 1.2em; }
+  #setup ol { padding-left: 1.3em; }
+  #setup li { margin-bottom: .6em; }
+  #setup input { width: 100%; font: inherit; padding: 12px; border-radius: 12px; border: 2px solid var(--line); margin: 6px 0 12px; }
+  #setup .go { font: inherit; font-weight: 700; padding: 14px 24px; border: none; border-radius: 12px; background: var(--leaf); color: #fff; cursor: pointer; }
+  .fine { font-size: .75em; color: var(--soft); }
+  footer { text-align: center; margin-top: 16px; }
+  footer a { color: var(--green); }
+  .hidden { display: none !important; }
+  .sr { position: absolute; left: -9999px; }
+</style>
+</head>
+<body>
+<main>
+  <header>
+    <img src="kale-logo.png" alt="Kale AI">
+    <div class="status" role="status" aria-live="polite"><span class="dot" id="dot"></span><span id="status">Hello!</span></div>
+  </header>
+
+  <section id="setup" class="hidden" aria-labelledby="setup-title">
+    <h2 id="setup-title">Let's get Kale ready (2 minutes, one time only)</h2>
+    <p>Kale needs a free "key" from Google to think. It costs nothing and stays on this device.</p>
+    <ol>
+      <li>Open <a href="https://aistudio.google.com/apikey" target="_blank" rel="noopener">Google AI Studio</a> and sign in with a Google account.</li>
+      <li>Press <b>Create API key</b>, then <b>Copy</b>.</li>
+      <li>Paste it here:</li>
+    </ol>
+    <label class="sr" for="key">Your Gemini API key</label>
+    <input id="key" type="password" autocomplete="off" placeholder="Paste your key here">
+    <label for="name">What should Kale call you? (optional)</label>
+    <input id="name" type="text" autocomplete="given-name" placeholder="Your first name">
+    <button class="go" id="save">Start talking to Kale</button>
+    <p class="fine">Your key and your chats are kept in this browser only. What you say to Kale goes from your browser to Google's Gemini to get an answer. Voice typing uses your browser's own speech service.</p>
+  </section>
+
+  <div id="app" class="hidden">
+    <div id="chat" aria-live="polite" aria-label="Conversation"></div>
+
+    <div class="talk">
+      <button id="mic" aria-describedby="mic-help"><span aria-hidden="true">🎤</span> <span id="mic-label">Tap and talk</span></button>
+    </div>
+    <p id="mic-help" class="note">Take your time. Kale waits until you've finished.</p>
+
+    <div class="row">
+      <button class="small" id="again">🔁 Say that again</button>
+      <button class="small" id="simpler">🧩 Simpler please</button>
+      <button class="small" id="hush">✋ Stop talking</button>
+    </div>
+
+    <form class="type" id="typeform">
+      <label class="sr" for="typed">Type to Kale</label>
+      <input id="typed" type="text" placeholder="Or type here..." autocomplete="off">
+      <button type="submit">Send</button>
+    </form>
+
+    <div class="row">
+      <button class="small" id="textsize">🔍 Bigger text</button>
+      <button class="small" id="voiceToggle">🔊 Voice on</button>
+      <button class="small" id="forget">Forget my key</button>
+    </div>
+  </div>
+
+  <footer class="note">Kale is a student project · <a href="https://github.com/lloyd-ca/KaleAI">how it works</a></footer>
+</main>
+
+<script>
+"use strict";
+// ---------------------------------------------------------------------------
+// Kale on the web. Same idea as the desktop version: patient listening,
+// short clear answers, quick local replies for simple things, and a
+// language model for everything else (each person's own free Gemini key).
+// ---------------------------------------------------------------------------
+const MODEL = "gemini-3.1-flash-lite";
+const PATIENCE_MS = 1800;          // silence that means "I've finished"
+const HISTORY_TURNS = 16;          // how much of the conversation Kale sees
+
+const $ = (id) => document.getElementById(id);
+const store = {
+  get: (k) => { try { return localStorage.getItem("kale." + k); } catch { return null; } },
+  set: (k, v) => { try { localStorage.setItem("kale." + k, v); } catch {} },
+  del: (k) => { try { localStorage.removeItem("kale." + k); } catch {} },
+};
+
+let history = [];          // [{role: "user"|"model", text}]
+let lastReply = "";
+let voiceOn = store.get("voice") !== "off";
+let busy = false;
+
+// ---- what Kale is like ------------------------------------------------------
+function personality() {
+  const name = store.get("name");
+  return `You are Kale, a friendly, patient helper. Talk like a kind person who is good with computers, not like a robot.
+${name ? `The person you're talking to is called ${name}. Use their name now and then.` : ""}
+How you talk (this matters: some people who use you find computers, or long sentences, hard):
+- Short, clear sentences in everyday words. No jargon. No sarcasm, and no jokes that could be taken literally.
+- One thing at a time. If something has steps, give the first one or two and ask if they're ready for the next.
+- Warm and encouraging. Never make anyone feel slow. Repeating or getting muddled is completely fine.
+- If you're not sure what they mean, ask one simple question instead of guessing.
+- Your replies are read out loud: one to three short sentences. No lists, no markdown, no emojis.
+- You run in a web browser, so you can't open apps or control the computer. If asked, say so kindly and explain how they could do it themselves.
+- The time now is ${new Date().toLocaleString("en-GB", { weekday: "long", day: "numeric", month: "long", hour: "2-digit", minute: "2-digit" })}.`;
+}
+
+// ---- quick answers without the AI -------------------------------------------
+function quickAnswer(text) {
+  const t = text.toLowerCase().replace(/[^a-z' ]/g, " ").replace(/\s+/g, " ").trim()
+    .replace(/^((hey|yo|oi|ok|okay|so|and) )*(kale )?/, "");
+  if (/^(what time is it|what's the time|what is the time|time)$/.test(t)) {
+    return "It's " + new Date().toLocaleTimeString("en-GB", { hour: "numeric", minute: "2-digit" }) + ".";
+  }
+  if (/^(what day is it|what's the date|what is the date|what's the date today|date)$/.test(t)) {
+    return "It's " + new Date().toLocaleDateString("en-GB", { weekday: "long", day: "numeric", month: "long" }) + ".";
+  }
+  return null;
+}
+
+// ---- the brain -------------------------------------------------------------------
+async function think(text) {
+  const key = store.get("key");
+  const contents = history.slice(-HISTORY_TURNS).map((m) => ({ role: m.role, parts: [{ text: m.text }] }));
+  contents.push({ role: "user", parts: [{ text }] });
+  const response = await fetch(`https://generativelanguage.googleapis.com/v1beta/models/${MODEL}:generateContent`, {
+    method: "POST",
+    headers: { "Content-Type": "application/json", "x-goog-api-key": key },
+    body: JSON.stringify({
+      systemInstruction: { parts: [{ text: personality() }] },
+      contents,
+      generationConfig: { thinkingConfig: { thinkingLevel: "LOW" } },   // quick answers, not deep thought
+    }),
+  });
+  const data = await response.json().catch(() => ({}));
+  if (!response.ok) {
+    const message = data?.error?.message || "";
+    console.warn("Gemini said:", response.status, message);
+    if (/api key|permission|unauthori[sz]ed/i.test(message) || response.status === 401 || response.status === 403) throw new Error("badkey");
+    if (response.status === 429) throw new Error("busy");
+    throw new Error("other");
+  }
+  const parts = data?.candidates?.[0]?.content?.parts || [];
+  const reply = parts.map((p) => p.text || "").join("").trim();
+  return reply || "Sorry, I didn't quite get that. Could you say it another way?";
+}
+
+async function answer(text, { show = true } = {}) {
+  text = text.trim();
+  if (!text || busy) return;
+  busy = true;
+  if (show) addMessage("you", text);
+  setStatus("thinking", "Thinking...");
+  let reply = quickAnswer(text);
+  if (!reply) {
+    try {
+      reply = await think(text);
+    } catch (problem) {
+      reply = {
+        badkey: "That key didn't work. Press 'Forget my key' and paste it again.",
+        busy: "I've had a lot of questions just now. Give me a minute and try again.",
+        other: "Something went wrong on my end. Please try asking again.",
+      }[problem.message] || "I can't reach the internet right now. Check your connection and try again.";
+    }
+  }
+  history.push({ role: "user", text }, { role: "model", text: reply });
+  lastReply = reply;
+  addMessage("kale", reply);
+  busy = false;
+  await say(reply);
+  setStatus("", "Ready when you are");
+}
+
+// ---- Kale's voice ---------------------------------------------------------------
+function pickVoice() {
+  const voices = speechSynthesis.getVoices();
+  return voices.find((v) => v.lang === "en-GB" && /natural|online|google/i.test(v.name))
+      || voices.find((v) => v.lang === "en-GB") || voices.find((v) => v.lang.startsWith("en")) || null;
+}
+
+function say(text) {
+  if (!voiceOn || !("speechSynthesis" in window)) return Promise.resolve();
+  speechSynthesis.cancel();
+  return new Promise((done) => {
+    const line = new SpeechSynthesisUtterance(text);
+    const voice = pickVoice();
+    if (voice) line.voice = voice;
+    line.lang = "en-GB";
+    line.rate = 0.95;                 // a touch slower is easier to follow
+    line.onend = line.onerror = () => done();
+    setStatus("speaking", "Speaking...");
+    speechSynthesis.speak(line);
+  });
+}
+
+// ---- listening: patient, waits until you've really finished ---------------------
+const Recognition = window.SpeechRecognition || window.webkitSpeechRecognition;
+let listener = null, heard = "", quietTimer = null;
+
+function startListening() {
+  if (!Recognition) return;
+  speechSynthesis?.cancel();
+  heard = "";
+  listener = new Recognition();
+  listener.lang = "en-GB";
+  listener.continuous = true;        // keep listening through pauses
+  listener.interimResults = true;
+  listener.onresult = (event) => {
+    let finalText = "", partial = "";
+    for (const result of event.results) {
+      if (result.isFinal) finalText += result[0].transcript;
+      else partial += result[0].transcript;
+    }
+    heard = (finalText + " " + partial).trim();
+    $("typed").value = heard;
+    clearTimeout(quietTimer);
+    quietTimer = setTimeout(stopListening, PATIENCE_MS);   // finished once it's quiet for a bit
+  };
+  listener.onerror = (event) => {
+    if (event.error === "not-allowed" || event.error === "service-not-allowed") {
+      addNote("Kale isn't allowed to use the microphone. You can type instead, or allow the microphone in your browser settings.");
+    }
+    resetMic();
+  };
+  listener.onend = () => {
+    const text = heard;
+    resetMic();
+    $("typed").value = "";
+    if (text) answer(text);
+  };
+  listener.start();
+  $("mic").classList.add("on");
+  $("mic-label").textContent = "Listening... tap when done";
+  setStatus("listening", "Listening to you...");
+}
+
+function stopListening() {
+  clearTimeout(quietTimer);
+  listener?.stop();
+}
+
+function resetMic() {
+  listener = null;
+  $("mic").classList.remove("on");
+  $("mic-label").textContent = "Tap and talk";
+  if (!busy) setStatus("", "Ready when you are");
+}
+
+// ---- the page --------------------------------------------------------------------
+function addMessage(who, text) {
+  const box = document.createElement("p");
+  box.className = "msg " + who;
+  const label = document.createElement("span");
+  label.className = "who";
+  label.textContent = who === "you" ? "You" : "Kale";
+  box.append(label, document.createTextNode(text));   // text only, never HTML
+  $("chat").append(box);
+  $("chat").scrollTop = $("chat").scrollHeight;
+}
+
+function addNote(text) {
+  const note = document.createElement("p");
+  note.className = "note";
+  note.textContent = text;
+  $("chat").append(note);
+}
+
+function setStatus(kind, text) {
+  $("dot").className = "dot " + kind;
+  $("status").textContent = text;
+}
+
+function showApp() {
+  $("setup").classList.add("hidden");
+  $("app").classList.remove("hidden");
+  const name = store.get("name");
+  addMessage("kale", name ? `Hiya ${name}. What can I help with?` : "Hiya. What can I help with?");
+  setStatus("", "Ready when you are");
+  if (!Recognition) {
+    $("mic").disabled = true;
+    $("mic-label").textContent = "Talking works in Chrome or Edge";
+    $("mic-help").textContent = "You can still type to Kale below.";
+  }
+}
+
+$("save").onclick = () => {
+  const key = $("key").value.trim();
+  if (key.length < 20) { $("key").focus(); setStatus("", "That key looks too short. Try pasting it again."); return; }
+  store.set("key", key);
+  if ($("name").value.trim()) store.set("name", $("name").value.trim().slice(0, 40));
+  showApp();
+};
+$("mic").onclick = () => (listener ? stopListening() : startListening());
+$("typeform").onsubmit = (event) => { event.preventDefault(); const text = $("typed").value; $("typed").value = ""; answer(text); };
+$("again").onclick = () => lastReply && say(lastReply);
+$("simpler").onclick = () => lastReply && answer("Can you say that again more simply, in shorter words?", { show: true });
+$("hush").onclick = () => { speechSynthesis?.cancel(); setStatus("", "Ready when you are"); };
+$("voiceToggle").onclick = () => {
+  voiceOn = !voiceOn;
+  store.set("voice", voiceOn ? "on" : "off");
+  $("voiceToggle").textContent = voiceOn ? "🔊 Voice on" : "🔇 Voice off";
+  if (!voiceOn) speechSynthesis?.cancel();
+};
+$("textsize").onclick = () => {
+  const sizes = ["", "big", "bigger"];
+  const next = sizes[(sizes.indexOf(document.body.className) + 1) % sizes.length];
+  document.body.className = next;
+  store.set("size", next);
+};
+$("forget").onclick = () => {
+  store.del("key");
+  location.reload();
+};
+
+document.body.className = store.get("size") || "";
+$("voiceToggle").textContent = voiceOn ? "🔊 Voice on" : "🔇 Voice off";
+if ("speechSynthesis" in window) speechSynthesis.getVoices();   // starts loading voices
+if (store.get("key")) showApp(); else $("setup").classList.remove("hidden");
+</script>
+</body>
+</html>
