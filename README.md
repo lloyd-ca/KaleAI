@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/kale-logo-transparent.png" alt="KaleAI" width="360">
+  <img src="assets/kale-logo.png" alt="KaleAI" width="340">
 </p>
 
 <p align="center"><b>A patient, private voice assistant that runs on old laptops.</b></p>
@@ -25,7 +25,7 @@ This is an early-stage project. The next step is testing it with people it's mea
 
 ## What it can do
 
-| | |
+| Feature | What it does |
 |---|---|
 | **Wake it** | Say "yo Kale" / "hey Kale", double clap, or point up at the webcam |
 | **Talk naturally** | Follow-up questions without the wake word; "cheers" ends the conversation |
@@ -71,7 +71,7 @@ A few of the more interesting parts:
 
 Measured on a 2-core x86 CPU with no GPU.
 
-| | |
+| What | Result |
 |---|---|
 | Memory use, everything running | ~540 MB |
 | Wake word: heard on voices it never trained on | ~80% of attempts |
